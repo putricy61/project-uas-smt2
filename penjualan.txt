@@ -1,0 +1,161 @@
+
+    === KASIR ===
+    nama: Cokelat frog
+    harga: 5000
+    jumlah: 25
+    total: 125000
+
+        
+    === KASIR ===
+    nama: ads
+    harga: 23
+    jumlah: 1
+    total: 23
+
+        
+        === KASIR ===
+        nama: Cokelat frog
+        harga: 5000
+        jumlah: 4
+        total: 20000
+
+            
+            === KASIR ===
+            nama: Cokelat frog
+            harga: 5000
+            jumlah: 200
+            total: 1000000
+
+                
+            === KASIR ===
+            nama: Hogwarts robe
+            harga: 10000
+            jumlah: 2
+            total: 20000
+
+                
+                === KASIR ===
+                nama: Cokelat frog
+                harga: 5000
+                jumlah: 1
+                total: 5000
+
+                    
+                === TRANSAKSI ===
+                nama: sendal
+                harga: 47000
+                jumlah: 4
+                total: 188000
+
+                    
+                === TRANSAKSI ===
+                nama: sendal
+                harga: 10000
+                jumlah: 5
+                total: 50000
+
+                    
+                === TRANSAKSI ===
+                nama: Monster book
+                harga: 75000
+                jumlah: 7
+                total: 525000
+
+                    
+                === TRANSAKSI ===
+                nama: Monster book
+                harga: 75000
+                jumlah: 5
+                total: 375000
+
+                    
+                === TRANSAKSI ===
+                nama: Monster book
+                harga: 75000
+                jumlah: 4
+                total: 300000
+
+                    
+                === TRANSAKSI ===
+                nama: Butter beer
+                harga: 20000
+                jumlah: 7
+                total: 140000
+
+                    
+                === TRANSAKSI ===
+                nama: Butter beer
+                harga: 20000
+                jumlah: 8
+                total: 160000
+
+                    
+                === TRANSAKSI ===
+                nama: Hogwarts robe
+                harga: 150000
+                jumlah: 2
+                total: 300000
+
+                    
+            === TRANSAKSI ===
+            no kamar: a89
+            harga: 567000
+            jumlah: 2
+            total: 1134000
+
+                    
+                === TRANSAKSI HOTEL ===
+                nama: Putri
+                harga: 359000
+                jumlah: Putri
+                lama: 2
+                total: 718000
+
+                    
+                === TRANSAKSI HOTEL ===
+                nama: putri
+                harga: 18000
+                jumlah: putri
+                lama: 7
+                total: 126000
+
+                    
+                === TRANSAKSI TIKET KERETA ===
+                tujuan: Diagon Aley
+                nama: putri
+                harga: 23000
+                jumlah: 5
+                total: 115000
+
+                    
+                === TRANSAKSI TIKET KERETA ===
+                tujuan: Hogsmeade
+                nama: jeno
+                harga: 60000
+                jumlah: 7
+                total: 420000
+
+                    
+                === TRANSAKSI TIKET PESAWAT ===
+                tujuan: Hogwarts
+                nama: jeno
+                harga: 1500000
+                jumlah: 5
+                total: 7500000
+
+                    
+                === TRANSAKSI TIKET PESAWAT ===
+                tujuan: Hogwarts
+                nama: jaemin
+                harga: 1500000
+                jumlah: 4
+                total: 6000000
+
+                    
+                === TRANSAKSI PRODUK ===
+                nama: Monster book
+                harga: 75000
+                jumlah: 3
+                total: 225000
+
+                    

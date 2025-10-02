@@ -1,0 +1,113 @@
+
+        === KASIR ===
+        nama: Putri
+        password: asd
+        
+        === KASIR ===
+        nama: admin
+        password: admin
+        
+        === KASIR ===
+        nama: asd
+        password: nbh
+        
+        === KASIR ===
+        nama: owner
+        password: owner
+        
+        === KASIR ===
+        nama: & C:/Users/putri/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/putri/Documents/Smt 2/Pemograman Dasar/Final/main.py"
+        password: & C:/Users/putri/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/putri/Documents/Smt 2/Pemograman Dasar/Final/main.py"
+        
+        === KASIR ===
+        nama: owner
+        password: owner
+        
+        === KASIR ===
+        nama: admin
+        password: admin
+        
+        === KASIR ===
+        nama: Putri
+        password: asd
+        
+        === KASIR ===
+        nama: owner
+        password: owner
+        
+        === KASIR ===
+        nama: & C:/Users/putri/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/putri/Documents/Smt 2/Pemograman Dasar/Final/main.py"
+        password: & C:/Users/putri/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/putri/Documents/Smt 2/Pemograman Dasar/Final/main.py"
+        
+        === USER ===
+        nama: admin
+        password: admin
+        
+        === USER ===
+        nama: Putri
+        password: asd
+        
+        === USER ===
+        nama: owner
+        password: owner
+        
+        === USER ===
+        nama: & C:/Users/putri/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/putri/Documents/Smt 2/Pemograman Dasar/Final/main.py"
+        password: & C:/Users/putri/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/putri/Documents/Smt 2/Pemograman Dasar/Final/main.py"
+        
+        === USER ===
+        nama: admin
+        password: admin
+        
+        === USER ===
+        nama: admin
+        password: admin
+        
+        === USER ===
+        nama: admin
+        password: admin
+        
+        === USER ===
+        nama: admin
+        password: admin
+        
+        === USER ===
+        nama: Putri
+        password: asd
+        
+        === USER ===
+        nama: owner
+        password: owner
+        
+        === USER ===
+        nama: asd
+        password: asd
+        
+        === USER ===
+        nama: asd
+        password: asd
+        
+        === USER ===
+        nama: sdf
+        password: mnh
+        
+        === USER ===
+        nama: draco
+        password: barudak
+        
+        === USER ===
+        nama: blaise
+        password: budaklondon
+        
+        === USER ===
+        nama: Theo
+        password: brrrr
+        
+        === USER ===
+        nama: & C:/Users/putri/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/putri/Documents/Smt 2/Pemograman Dasar/Final/main.py"
+        password: & C:/Users/putri/AppData/Local/Programs/Python/Python313/python.exe "c:/Users/putri/Documents/Smt 2/Pemograman Dasar/Final/main.py"
+        
+        === USER ===
+        nama: Pansy
+        password: wekwekwek
+        
